@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="The official home of the Mpoma DLS League 2026/27 season. Fixtures, standings and league documents.">
+<title>Mpoma DLS League | Season 2026/27</title>
+<style>
+:root{--bg:#071326;--panel:#102541;--panel2:#142e50;--ink:#f4f7ff;--muted:#a9bad1;--gold:#ffd34e;--cyan:#32d8ef;--pink:#ed3c9b;--line:rgba(255,255,255,.1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 10% 0%,#153d70 0,transparent 35%),radial-gradient(ellipse at 90% 15%,#4a164c 0,transparent 32%),var(--bg);color:var(--ink);font-family:Inter,Segoe UI,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(5,15,31,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.04em}.brand img{width:44px;height:44px;border-radius:12px;object-fit:cover;border:1px solid #ffffff44}.brand span{font-size:14px}.brand small{display:block;color:var(--gold);font-size:9px;letter-spacing:.16em;margin-top:3px}
+nav{display:flex;gap:24px;color:#d9e5f7;font-size:13px;font-weight:700}nav a:hover{color:var(--gold)}.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:9px 12px;border-radius:9px}
+.hero{padding:62px 0 42px}.hero-card{min-height:380px;position:relative;overflow:hidden;border:1px solid #ffffff20;border-radius:26px;background:linear-gradient(100deg,rgba(4,14,34,.96),rgba(7,22,47,.65) 55%,rgba(75,12,69,.42)),url('assets/league-cover.jpg') center/cover;box-shadow:0 25px 80px #0007;display:flex;align-items:center;padding:clamp(28px,6vw,72px)}
+.hero-copy{max-width:660px}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--gold);font-weight:900;font-size:11px;letter-spacing:.19em;text-transform:uppercase}.dot{width:7px;height:7px;background:#48e0a2;border-radius:50%;box-shadow:0 0 12px #48e0a2}
+h1{font-size:clamp(38px,6.3vw,72px);line-height:.98;letter-spacing:-.055em;margin:20px 0 14px;text-transform:uppercase}h1 em{font-style:normal;color:var(--gold)}.hero p{color:#d2deef;max-width:540px;line-height:1.7;font-size:15px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 18px;border-radius:10px;font-size:12px;font-weight:900;letter-spacing:.04em;border:1px solid transparent;transition:.2s}.btn.primary{background:var(--gold);color:#111b2b}.btn.secondary{border-color:#ffffff55;background:#ffffff12}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0 58px}.stat{background:linear-gradient(145deg,#132d4d,#0c1e37);border:1px solid var(--line);border-radius:16px;padding:19px}.stat strong{font-size:27px;display:block;color:var(--gold)}.stat span{font-size:10px;letter-spacing:.13em;color:var(--muted);font-weight:800;text-transform:uppercase}
+section{padding:22px 0 48px;scroll-margin-top:90px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:20px}.kicker{color:var(--cyan);font-size:10px;letter-spacing:.2em;font-weight:900;text-transform:uppercase}.section-head h2{font-size:clamp(25px,4vw,36px);margin:7px 0 0;letter-spacing:-.035em}.section-head p{margin:0;color:var(--muted);font-size:12px}
+.panel{background:linear-gradient(145deg,rgba(19,43,73,.96),rgba(10,27,49,.96));border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 16px 45px #0003}
+.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:760px;font-size:12px}th{background:#08172c;color:#b8c8df;text-align:center;padding:15px 10px;font-size:10px;letter-spacing:.12em;text-transform:uppercase}th:nth-child(2),td:nth-child(2){text-align:left}td{padding:13px 10px;text-align:center;border-top:1px solid var(--line);color:#dce7f5}tbody tr:nth-child(even){background:#ffffff06}tbody tr:hover{background:#ffffff0d}.rank{color:var(--gold);font-weight:900}.team{font-weight:800;color:white}.points{font-weight:900;color:var(--gold)}.form{color:#758ba8;letter-spacing:3px}.table-note{padding:14px 18px;color:var(--muted);font-size:11px;border-top:1px solid var(--line)}
+.toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.select,.search{background:#0a1a30;color:white;border:1px solid var(--line);padding:11px 13px;border-radius:9px;font:inherit;font-size:12px;outline:none}.search{width:min(230px,100%)}
+.fixture-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.leg-title{padding:15px 18px;background:linear-gradient(90deg,#f8cc4a,#f0a92e);color:#142038;font-size:11px;font-weight:1000;letter-spacing:.12em;text-transform:uppercase}.leg-title.away{background:linear-gradient(90deg,#24cde7,#3778ee);color:#06172b}.round{padding:13px 16px;border-bottom:1px solid var(--line)}.round:last-child{border-bottom:0}.round-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px}.round-head b{font-size:11px;color:var(--gold);letter-spacing:.12em}.round-head small{color:var(--muted);font-size:10px}.matches{display:grid;grid-template-columns:1fr 1fr;gap:7px 12px}.match{font-size:11px;color:#dce7f5;display:flex;justify-content:space-between;gap:8px;padding:7px 8px;background:#ffffff07;border-radius:7px}.match span:last-child{color:var(--cyan);font-weight:900}
+.docs{display:grid;grid-template-columns:1fr 1fr;gap:16px}.doc{padding:22px;display:flex;align-items:center;gap:16px}.doc-icon{width:48px;height:54px;border-radius:10px;background:#ffd34e18;color:var(--gold);display:grid;place-items:center;font-size:13px;font-weight:1000;border:1px solid #ffd34e55}.doc h3{margin:0 0 6px;font-size:15px}.doc p{margin:0;color:var(--muted);font-size:11px;line-height:1.5}.doc .btn{margin-left:auto;white-space:nowrap;padding:10px 12px}
+.teams{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.team-card{padding:17px;border-radius:13px;background:#ffffff08;border:1px solid var(--line);font-size:13px;font-weight:800;display:flex;align-items:center;gap:11px}.team-card i{font-style:normal;color:var(--gold);font-size:10px}
+footer{margin-top:32px;border-top:1px solid var(--line);padding:26px 0 38px;color:var(--muted);font-size:11px}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.foot b{color:white}
+@media(max-width:760px){nav{display:none;position:absolute;top:74px;left:0;right:0;background:#08172c;padding:20px 4%;flex-direction:column;gap:18px;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.hero{padding-top:28px}.hero-card{min-height:430px;background-position:60% center}.stats{grid-template-columns:repeat(2,1fr);margin-bottom:35px}.fixture-grid,.docs{grid-template-columns:1fr}.teams{grid-template-columns:repeat(2,1fr)}.section-head{align-items:start;flex-direction:column}.doc{flex-wrap:wrap}.doc .btn{margin-left:64px}}
+@media(max-width:420px){.matches{grid-template-columns:1fr}.teams{grid-template-columns:1fr 1fr}.brand span{font-size:11px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+ <a class="brand" href="#home"><img src="assets/league-cover.jpg" alt="Mpoma DLS League artwork"><span>MPOMA DLS LEAGUE<small>OFFICIAL • 2026/27</small></span></a>
+ <nav id="nav"><a href="#standings">STANDINGS</a><a href="#fixtures">FIXTURES</a><a href="#clubs">TEAMS</a><a href="#documents">DOCUMENTS</a></nav>
+ <button class="menu" id="menu" aria-label="Toggle navigation">MENU</button>
+</div></header>
+<main id="home" class="wrap">
+ <div class="hero"><div class="hero-card"><div class="hero-copy">
+  <div class="eyebrow"><span class="dot"></span> THE NEW SEASON IS HERE</div>
+  <h1>One league.<br><em>Twelve contenders.</em></h1>
+  <p>Welcome to the official Mpoma DLS League hub for the 2026/27 season. Follow the table, explore every round and access the official league documents in one place.</p>
+  <div class="actions"><a class="btn primary" href="#fixtures">VIEW FIXTURES <span>→</span></a><a class="btn secondary" href="#standings">LEAGUE TABLE</a></div>
+ </div></div></div>
+ <div class="stats">
+  <div class="stat"><strong>12</strong><span>Teams competing</span></div><div class="stat"><strong>22</strong><span>Matches per team</span></div><div class="stat"><strong>132</strong><span>Total matches</span></div><div class="stat"><strong>2026/27</strong><span>Season</span></div>
+ </div>
+ <section id="standings">
+  <div class="section-head"><div><div class="kicker">The race for the top</div><h2>League standings</h2></div><p>Pre-season table • All teams start on zero points</p></div>
+  <div class="panel"><div class="table-wrap"><table><thead><tr><th>Pos</th><th>Team</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GF</th><th>GA</th><th>GD</th><th>Pts</th><th>Form</th></tr></thead><tbody id="tableBody"></tbody></table></div><div class="table-note">FORM GUIDE: The last five results will appear here once matches begin. Standings should be updated after every matchday.</div></div>
+ </section>
+ <section id="fixtures">
+  <div class="section-head"><div><div class="kicker">The road to glory</div><h2>Season fixtures</h2></div><div class="toolbar"><select class="select" id="roundFilter"><option value="all">All rounds</option></select><input class="search" id="fixtureSearch" placeholder="Search a team..."></div></div>
+  <div class="fixture-grid">
+   <div class="panel"><div class="leg-title">First leg • Rounds 01–11</div><div id="firstLeg"></div></div>
+   <div class="panel"><div class="leg-title away">Second leg • Rounds 12–22</div><div id="secondLeg"></div></div>
+  </div>
+  <p style="color:var(--muted);font-size:11px;line-height:1.6;margin:13px 2px">Every team plays every other team twice. Second-leg rematches are spread across different rounds and home/away is reversed. No dates or venues are specified in the official fixture document.</p>
+ </section>
+ <section id="clubs">
+  <div class="section-head"><div><div class="kicker">Meet the contenders</div><h2>12 teams. One title.</h2></div><p>Official league participants</p></div>
+  <div class="teams" id="teamGrid"></div>
+ </section>
+ <section id="documents">
+  <div class="section-head"><div><div class="kicker">Official downloads</div><h2>League documents</h2></div><p>Open the original PDF documents</p></div>
+  <div class="docs">
+   <div class="panel doc"><div class="doc-icon">PDF</div><div><h3>Pre-season league table</h3><p>Official standings template for all 12 teams.</p></div><a class="btn primary" href="documents/league-table-preseason.pdf" target="_blank" rel="noopener">OPEN PDF ↗</a></div>
+   <div class="panel doc"><div class="doc-icon">PDF</div><div><h3>Revised league fixtures</h3><p>Full home-and-away schedule across 22 rounds.</p></div><a class="btn primary" href="documents/league-fixtures-2026-27.pdf" target="_blank" rel="noopener">OPEN PDF ↗</a></div>
+  </div>
+ </section>
+</main>
+<footer><div class="wrap foot"><span><b>MPOMA DLS LEAGUE</b> • Official league hub</span><span>Season 2026/27 • Built for the beautiful game</span></div></footer>
+<script>
+const teams=["Lubega","Lumu","Ouma","Sudais","Amanya","Bwire","Rajab","Trevor","Abbas","Elvis","Caleb","Acebo's bro"];
+const first=[
+[["Lubega","Acebo's bro"],["Abbas","Sudais"],["Caleb","Lumu"],["Amanya","Trevor"],["Ouma","Elvis"],["Rajab","Bwire"]],
+[["Caleb","Lubega"],["Ouma","Trevor"],["Acebo's bro","Elvis"],["Rajab","Sudais"],["Abbas","Lumu"],["Amanya","Bwire"]],
+[["Lubega","Elvis"],["Rajab","Lumu"],["Abbas","Caleb"],["Ouma","Bwire"],["Acebo's bro","Trevor"],["Amanya","Sudais"]],
+[["Abbas","Lubega"],["Acebo's bro","Bwire"],["Elvis","Trevor"],["Amanya","Lumu"],["Rajab","Caleb"],["Ouma","Sudais"]],
+[["Lubega","Trevor"],["Amanya","Caleb"],["Rajab","Abbas"],["Acebo's bro","Sudais"],["Elvis","Bwire"],["Ouma","Lumu"]],
+[["Rajab","Lubega"],["Elvis","Sudais"],["Trevor","Bwire"],["Ouma","Caleb"],["Amanya","Abbas"],["Acebo's bro","Lumu"]],
+[["Lubega","Bwire"],["Ouma","Abbas"],["Amanya","Rajab"],["Elvis","Lumu"],["Trevor","Sudais"],["Acebo's bro","Caleb"]],
+[["Amanya","Lubega"],["Trevor","Lumu"],["Bwire","Sudais"],["Acebo's bro","Abbas"],["Ouma","Rajab"],["Elvis","Caleb"]],
+[["Lubega","Sudais"],["Acebo's bro","Rajab"],["Ouma","Amanya"],["Trevor","Caleb"],["Bwire","Lumu"],["Elvis","Abbas"]],
+[["Ouma","Lubega"],["Bwire","Caleb"],["Sudais","Lumu"],["Elvis","Rajab"],["Acebo's bro","Amanya"],["Trevor","Abbas"]],
+[["Lubega","Lumu"],["Elvis","Amanya"],["Acebo's bro","Ouma"],["Bwire","Abbas"],["Sudais","Caleb"],["Trevor","Rajab"]]
+];
+const second=[
+[["Lubega","Rajab"],["Sudais","Elvis"],["Bwire","Trevor"],["Caleb","Ouma"],["Abbas","Amanya"],["Lumu","Acebo's bro"]],
+[["Acebo's bro","Lubega"],["Sudais","Abbas"],["Lumu","Caleb"],["Trevor","Amanya"],["Elvis","Ouma"],["Bwire","Rajab"]],
+[["Sudais","Lubega"],["Rajab","Acebo's bro"],["Amanya","Ouma"],["Caleb","Trevor"],["Lumu","Bwire"],["Abbas","Elvis"]],
+[["Elvis","Lubega"],["Lumu","Rajab"],["Caleb","Abbas"],["Bwire","Ouma"],["Trevor","Acebo's bro"],["Sudais","Amanya"]],
+[["Lumu","Lubega"],["Amanya","Elvis"],["Ouma","Acebo's bro"],["Abbas","Bwire"],["Caleb","Sudais"],["Rajab","Trevor"]],
+[["Trevor","Lubega"],["Caleb","Amanya"],["Abbas","Rajab"],["Sudais","Acebo's bro"],["Bwire","Elvis"],["Lumu","Ouma"]],
+[["Lubega","Amanya"],["Lumu","Trevor"],["Sudais","Bwire"],["Abbas","Acebo's bro"],["Rajab","Ouma"],["Caleb","Elvis"]],
+[["Lubega","Caleb"],["Trevor","Ouma"],["Elvis","Acebo's bro"],["Sudais","Rajab"],["Lumu","Abbas"],["Bwire","Amanya"]],
+[["Lubega","Ouma"],["Caleb","Bwire"],["Lumu","Sudais"],["Rajab","Elvis"],["Amanya","Acebo's bro"],["Abbas","Trevor"]],
+[["Lubega","Abbas"],["Bwire","Acebo's bro"],["Trevor","Elvis"],["Lumu","Amanya"],["Caleb","Rajab"],["Sudais","Ouma"]],
+[["Bwire","Lubega"],["Abbas","Ouma"],["Rajab","Amanya"],["Lumu","Elvis"],["Sudais","Trevor"],["Caleb","Acebo's bro"]]
+];
+const body=document.getElementById('tableBody');
+teams.forEach((t,i)=>{body.innerHTML+=`<tr><td class="rank">${i+1}</td><td class="team">${t}</td>${Array(7).fill('<td>0</td>').join('')}<td class="points">0</td><td class="form">— — — — —</td></tr>`});
+const filter=document.getElementById('roundFilter'), search=document.getElementById('fixtureSearch');
+for(let i=1;i<=22;i++){let o=document.createElement('option');o.value=i;o.textContent='Round '+String(i).padStart(2,'0');filter.appendChild(o)}
+function renderFixtures(){
+ const q=search.value.toLowerCase(), f=filter.value;
+ [first,second].forEach((leg,idx)=>{
+  const root=document.getElementById(idx?'secondLeg':'firstLeg');root.innerHTML='';
+  leg.forEach((matches,i)=>{
+   const round=i+(idx?12:1);if(f!=='all'&&Number(f)!==round)return;
+   const shown=matches.filter(m=>m.join(' ').toLowerCase().includes(q));if(!shown.length)return;
+   const el=document.createElement('div');el.className='round';
+   el.innerHTML=`<div class="round-head"><b>ROUND ${String(round).padStart(2,'0')}</b><small>6 MATCHES</small></div><div class="matches">${shown.map(m=>`<div class="match"><span>${m[0]}</span><span>vs</span><span>${m[1]}</span></div>`).join('')}</div>`;root.appendChild(el);
+  });
+ });
+}
+filter.addEventListener('change',renderFixtures);search.addEventListener('input',renderFixtures);renderFixtures();
+teams.forEach((t,i)=>{document.getElementById('teamGrid').innerHTML+=`<div class="team-card"><i>${String(i+1).padStart(2,'0')}</i>${t}</div>`});
+document.getElementById('menu').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body></html>
